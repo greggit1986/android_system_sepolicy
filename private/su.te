@@ -1,6 +1,5 @@
 typeattribute su coredomain;
 
-userdebug_or_eng(`
   domain_auto_trans(shell, su_exec, su)
   # Allow dumpstate to call su on userdebug / eng builds to collect
   # additional information.
@@ -131,7 +130,6 @@ userdebug_or_eng(`
   typeattribute su hal_wifi_client;
   typeattribute su hal_wifi_hostapd_client;
   typeattribute su hal_wifi_supplicant_client;
-')
 
 # su is also permissive to permit setenforce.
 permissive su;

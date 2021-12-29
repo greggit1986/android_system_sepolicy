@@ -1,6 +1,5 @@
 typeattribute su coredomain;
 
-userdebug_or_eng(`
   domain_auto_trans(shell, su_exec, su)
   # Allow dumpstate to call su on userdebug / eng builds to collect
   # additional information.
@@ -29,7 +28,6 @@ userdebug_or_eng(`
 
   # Allow root to set MTE permissive mode.
   set_prop(su, permissive_mte_prop);
-')
 
 # su is also permissive to permit setenforce.
 permissive su;
